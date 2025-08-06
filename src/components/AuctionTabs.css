@@ -1,0 +1,114 @@
+/* AuctionTabs Component Styles - No CSS Variables */
+.tabs{
+  display: flex;
+  gap: 16px;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  background-color: #ffffff;
+  justify-content:space-evenly;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;  
+}
+
+.active{
+  height: 41px;
+
+}
+.tab-count{
+  /* width: 89px; */
+  height: 40px;
+}
+
+
+
+
+
+
+
+
+.auction-tabs {
+  display: flex;
+  gap: 20px;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  background-color: #ffffff;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.auction-tabs__tab {
+  background: none;
+  border: none;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #444444;
+  position: relative;
+  padding-bottom: 8px;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.auction-tabs__tab:hover {
+  color: #4c6ef5;
+}
+
+.auction-tabs__tab--active {
+  color: #4c6ef5;
+  border-bottom: 3px solid #4c6ef5;
+}
+
+.auction-tabs__count {
+  background-color: #f2f2fa;
+  border-radius: 8px;
+  font-size: 13px;
+  padding: 2px 8px;
+  color: #555555;
+  margin-left: 6px;
+  font-weight: normal;
+}
+
+/* Responsive styles */
+@media (max-width: 640px) {
+  .auction-tabs {
+    padding: 8px;
+    gap: 12px;
+  }
+  
+  .auction-tabs__tab {
+    font-size: 15px;
+  }
+}
+
+@media only screen and (min-width:768px){
+  .auction-tabs {
+    padding: 8px;
+    gap: 16px;
+  }
+  
+  .auction-tabs__tab {
+    font-size: 16px;
+  }
+
+
+}
+
+
+
+@media only screen and (min-width:1200px){
+  .auction-tabs {
+    padding: 12px;
+    gap: 20px;
+  }
+  
+  .auction-tabs__tab {
+    font-size: 17px;
+  }
+  .auction-tabs__count {
+    font-size: 14px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    margin-left: 8px;
+  }
+
+}
